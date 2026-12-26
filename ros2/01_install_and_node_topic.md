@@ -28,3 +28,7 @@
 
 ## 4. 다음 주 계획 (1/2)
 - ROS 2 서비스(Service) · 액션(Action) · 파라미터(Parameter) 실습
+
+## 5. 실습 스크린샷
+[./images/turtlesim.png]
+[./images/rqt_graph.png]
