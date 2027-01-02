@@ -1,0 +1,7 @@
+.env
+.venv/
+pgdata/
+yugioh_raw.json
+yugioh_cards.csv
+__pycache__/
+.idea/
